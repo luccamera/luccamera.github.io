@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LucCamera 1.0.0 (DEMO) | Dokumentasi &amp; Unduh APK Android</title>
+  <meta name="description" content="LucCamera adalah aplikasi kamera Android modern dengan antarmuka Liquid Glass, mode Foto AI 4K, Video, Cinematic, AI Stabilizer, serta Photo Editor bawaan.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="LucCamera Beranda">
+        <svg width="30" height="30" viewBox="0 0 108 108" fill="none" aria-hidden="true">
+          <circle cx="54" cy="54" r="50" fill="#161A24"/>
+          <circle cx="54" cy="54" r="36" stroke="#E8ECF4" stroke-width="5"/>
+          <circle cx="54" cy="54" r="24" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.42)" stroke-width="2"/>
+          <circle cx="54" cy="54" r="12" fill="#F5B841"/>
+          <circle cx="46" cy="46" r="4" fill="rgba(255,255,255,0.85)"/>
+        </svg>
+        <span class="brand-name">LucCamera</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <a href="#fitur">Fitur</a>
+        <a href="#catatan">Catatan</a>
+        <a href="#panduan">Panduan</a>
+        <a href="#komunitas">Komunitas</a>
+      </nav>
+
+      <a class="btn-header" href="./downloads/LucCamera-1.0.0-DEMO.apk" download>Unduh APK</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="version-line">Version 1.0.0 (DEMO) &middot; Android 8.0+</p>
+          <h1>Kamera Android dengan Foto 4K, Video Cinematic, dan Editor Bawaan.</h1>
+          <p class="hero-lead">
+            LucCamera dirancang untuk mengangkat kualitas tangkapan kamera HP harian lewat pemrosesan HDR, penajaman detail, shader GPU real-time, antarmuka Liquid Glass, serta studio edit foto langsung di dalam aplikasi.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" id="downloadApkBtn" href="./downloads/LucCamera-1.0.0-DEMO.apk" download>
+              Unduh LucCamera APK
+            </a>
+            <a class="btn-secondary" href="https://discord.gg/HKn7uXqpHU" target="_blank" rel="noopener noreferrer">
+              Gabung Discord
+            </a>
+          </div>
+          <p class="download-meta" id="downloadStatus">
+            Build rilis terproteksi (R8 Obfuscated) &middot; Gratis untuk diuji langsung di Android.
+          </p>
+        </div>
+
+        <aside class="spec-panel" aria-label="Spesifikasi rilis">
+          <h2>Informasi Rilis</h2>
+          <dl class="spec-list">
+            <div class="spec-row">
+              <dt>Versi</dt>
+              <dd>1.0.0 (DEMO)</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Platform</dt>
+              <dd>Android 8.0+ (API 26+)</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Ukuran APK</dt>
+              <dd id="apkSizeValue">2.13 MB</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Proteksi Kode</dt>
+              <dd>R8 Shrunk &amp; Obfuscated</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Developer</dt>
+              <dd>Lucien Dev (lucien.dev)</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Features Documentation -->
+    <section class="section" id="fitur">
+      <div class="container">
+        <div class="section-head">
+          <h2>Dokumentasi Fitur Utama</h2>
+          <p>Ringkasan modul yang tersedia pada rilis 1.0.0 (DEMO).</p>
+        </div>
+
+        <div class="doc-grid">
+          <article class="doc-item">
+            <span class="doc-num">01</span>
+            <div>
+              <h3>Mode Foto &amp; AI 4K</h3>
+              <p>
+                Mengambil gambar dengan kualitas maksimal melalui CameraX dan Camera2 Interop. Saat AI 4K aktif, foto melewati pipeline Smart HDR tone mapping, kalibrasi warna ramah kulit, penajaman detail anti-noise, serta upscaling bersih hingga 3840px lalu disimpan sebagai JPEG 98% di <code>DCIM/LucCamera</code>.
+              </p>
+            </div>
+          </article>
+
+          <article class="doc-item">
+            <span class="doc-num">02</span>
+            <div>
+              <h3>Mode Video &amp; Cinematic GPU</h3>
+              <p>
+                Shader OpenGL ES 2.0 memproses frame video secara real-time di GPU sekaligus merekam hasilnya ke <code>Movies/LucCamera</code>. Mode Cinematic menambahkan bokeh kedalaman yang mengikuti titik fokus sentuhan, profil warna filmic, serta opsi letterbox 2.39:1.
+              </p>
+            </div>
+          </article>
+
+          <article class="doc-item">
+            <span class="doc-num">03</span>
+            <div>
+              <h3>AI Stabilizer Camera (Video &amp; Cinematic)</h3>
+              <p>
+                Stabilisasi berbasis software memanfaatkan sensor Gyroscope (dengan fallback Accelerometer) dan kompensasi GPU agar HP tanpa OIS/EIS bawaan tetap dapat meredam guncangan ringan saat merekam. Dapat dinyalakan atau dimatikan langsung dari tombol di layar.
+              </p>
+            </div>
+          </article>
+
+          <article class="doc-item">
+            <span class="doc-num">04</span>
+            <div>
+              <h3>Galeri Zoom &amp; Photo Editor Studio</h3>
+              <p>
+                Penampil galeri mendukung pinch-to-zoom hingga 5x dan ketuk 2x. Dilengkapi 4 alat edit langsung di perangkat: <strong>AI Edit</strong> (preset &amp; slider warna), <strong>Hapus Objek Pensil</strong> (coret objek untuk dihapus mulus), <strong>Hapus Background</strong> (PNG transparan, Blur Bokeh, Studio), dan <strong>Kolase</strong> 2 sampai 4 foto.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Important Compatibility Notice -->
+    <section class="section" id="catatan">
+      <div class="container">
+        <div class="notice-box" role="note" aria-label="Catatan kompatibilitas">
+          <h2>Catatan Penting &amp; Batasan Perangkat</h2>
+          <ul class="notice-list">
+            <li>
+              <strong>AI Stabilizer mungkin tidak bekerja dengan baik di beberapa HP.</strong>
+              Fitur ini bekerja secara software memakai sensor Gyroscope/Accelerometer perangkat. Pada beberapa HP yang tidak memiliki gyroscope fisik, memiliki delay sensor tinggi, atau kalibrasi ROM berbeda, hasil stabilisasi bisa terasa kurang halus atau sedikit bergoyang. Anda dapat mematikan tombol <code>AI STABILIZER</code> kapan saja di mode Video dan Cinematic.
+            </li>
+            <li>
+              <strong>Resolusi 4K Video mengikuti batas hardware sensor.</strong>
+              Jika encoder kamera perangkat hanya mendukung maksimal 1080p, LucCamera otomatis menyesuaikan ke resolusi tertinggi yang didukung sensor agar rekaman tetap stabil dan tidak gagal.
+            </li>
+            <li>
+              <strong>Status Versi 1.0.0 (DEMO).</strong>
+              Aplikasi masih dalam tahap uji coba awal. Jika menemukan bug atau kendala di tipe HP tertentu, silakan laporkan lewat server Discord resmi.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Installation Guide -->
+    <section class="section" id="panduan">
+      <div class="container">
+        <div class="section-head">
+          <h2>Cara Memasang APK</h2>
+          <p>Langkah singkat untuk mulai menguji LucCamera di perangkat Android Anda.</p>
+        </div>
+
+        <ol class="steps-list">
+          <li>
+            <strong>Unduh file APK</strong>
+            <p>Tekan tombol Unduh LucCamera APK di atas untuk menyimpan <code>LucCamera-1.0.0-DEMO.apk</code> ke perangkat Anda.</p>
+          </li>
+          <li>
+            <strong>Izinkan instalasi APK</strong>
+            <p>Buka file APK dari File Manager atau browser, lalu aktifkan izin "Instal aplikasi yang tidak dikenal" bila diminta Android.</p>
+          </li>
+          <li>
+            <strong>Berikan izin kamera &amp; mikrofon</strong>
+            <p>Saat pertama kali dibuka, izinkan akses Kamera, Mikrofon, dan Media agar perekaman video bersuara serta penyimpanan galeri berjalan penuh.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Support & Community -->
+    <section class="section" id="komunitas">
+      <div class="container">
+        <div class="support-band">
+          <div class="support-copy">
+            <h2>Dukung Pengembangan &amp; Gabung Komunitas</h2>
+            <p>
+              Dikembangkan secara independen oleh <strong>Lucien Dev</strong>. Dukung pengembangan fitur kamera dan pembaruan berikutnya melalui Trakteer, atau kirim saran dan laporan bug di Discord.
+            </p>
+          </div>
+          <div class="support-links">
+            <a class="support-card support-card-accent" href="https://trakteer.id/lucien.dev" target="_blank" rel="noopener noreferrer">
+              <span class="support-title">Support di Trakteer</span>
+              <span class="support-url">trakteer.id/lucien.dev</span>
+            </a>
+            <a class="support-card" href="https://discord.gg/HKn7uXqpHU" target="_blank" rel="noopener noreferrer">
+              <span class="support-title">Server Discord</span>
+              <span class="support-url">discord.gg/HKn7uXqpHU</span>
+            </a>
+            <a class="support-card" href="http://luccamera.github.io/" target="_blank" rel="noopener noreferrer">
+              <span class="support-title">Website Resmi</span>
+              <span class="support-url">luccamera.github.io</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>LucCamera Version 1.0.0 (DEMO) &middot; Developed by Lucien Dev</p>
+      <p><a href="#top">Kembali ke atas</a></p>
+    </div>
+  </footer>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
