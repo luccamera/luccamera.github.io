@@ -71,12 +71,11 @@ code {
 }
 
 .header-inner {
-  display: flex;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
   align-items: center;
-  justify-content: space-between;
   min-height: 64px;
-  gap: 14px;
-  flex-wrap: wrap;
+  gap: 18px;
   padding-top: 8px;
   padding-bottom: 8px;
 }
@@ -90,12 +89,14 @@ code {
   font-weight: 700;
   font-size: 1.05rem;
   letter-spacing: 0.01em;
+  white-space: nowrap;
 }
 
 .site-nav {
   display: flex;
   align-items: center;
-  gap: 18px;
+  justify-content: center;
+  gap: 20px;
 }
 
 .site-nav a {
@@ -498,32 +499,51 @@ code {
 
 @media (max-width: 900px) {
   .header-inner {
-    gap: 8px;
+    grid-template-columns: 1fr auto;
+    row-gap: 8px;
+    column-gap: 10px;
+    padding-top: 10px;
+    padding-bottom: 8px;
+  }
+
+  .brand {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .header-actions {
+    grid-column: 2;
+    grid-row: 1;
+    gap: 6px;
   }
 
   .site-nav {
-    order: 3;
+    grid-column: 1 / -1;
+    grid-row: 2;
     width: 100%;
     justify-content: space-between;
-    gap: 8px;
+    gap: 6px;
     padding-top: 6px;
     border-top: 1px solid var(--border);
     overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .site-nav::-webkit-scrollbar {
+    display: none;
   }
 
   .site-nav a {
     font-size: 0.86rem;
+    padding: 0 6px;
     white-space: nowrap;
-  }
-
-  .header-actions {
-    gap: 6px;
   }
 
   .btn-nav-outline,
   .btn-header {
-    padding: 0 10px;
-    font-size: 0.8rem;
+    min-height: 40px;
+    padding: 0 11px;
+    font-size: 0.82rem;
   }
 
   .hero {
@@ -535,6 +555,15 @@ code {
   .steps-list,
   .support-band {
     grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .spec-panel {
+    padding: 18px 20px;
+  }
+
+  .section {
+    padding: 40px 0;
   }
 
   .notice-box {
@@ -542,15 +571,70 @@ code {
   }
 }
 
-@media (max-width: 460px) {
-  .brand-name {
-    font-size: 0.96rem;
+@media (max-width: 560px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .header-inner {
+    grid-template-columns: 1fr;
+    row-gap: 8px;
+  }
+
+  .brand {
+    grid-column: 1;
+    grid-row: 1;
+    justify-content: center;
+  }
+
+  .header-actions {
+    grid-column: 1;
+    grid-row: 2;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.25fr;
+    gap: 8px;
   }
 
   .btn-nav-outline,
   .btn-header {
-    padding: 0 9px;
-    font-size: 0.78rem;
+    width: 100%;
+    min-height: 44px;
+    padding: 0 8px;
+    font-size: 0.82rem;
+  }
+
+  .site-nav {
+    grid-column: 1;
+    grid-row: 3;
+    justify-content: space-around;
+  }
+
+  .hero-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+  }
+
+  .doc-item {
+    padding: 18px;
+    gap: 12px;
+  }
+
+  .spec-row {
+    font-size: 0.86rem;
+  }
+
+  .support-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    padding: 14px 16px;
   }
 }
 

@@ -1,10 +1,13 @@
 document.addEventListener("DOMContentLoaded", function () {
   var downloadBtn = document.getElementById("downloadApkBtn");
-  var statusEl = document.getElementById("downloadStatus");
 
-  if (downloadBtn && statusEl) {
+  if (downloadBtn) {
     downloadBtn.addEventListener("click", function () {
-      statusEl.textContent = "Mengunduh LucCamera-1.0.0-DEMO.apk... Buka file setelah unduhan selesai.";
+      var original = downloadBtn.textContent;
+      downloadBtn.textContent = "Mengunduh APK...";
+      setTimeout(function () {
+        downloadBtn.textContent = original;
+      }, 3000);
     });
   }
 });
